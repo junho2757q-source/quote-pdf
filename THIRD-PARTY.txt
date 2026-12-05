@@ -1,0 +1,55 @@
+이 페이지의 생성기(dist/app.js)에 포함된 오픈소스와 라이선스
+
+dist/app.js 는 원본 앱(esbuild 0.28.x, --bundle --minify)을 다시 빌드해 얻은 metafile 로 확인한
+번들 포함 서드파티 패키지 35개를 모두 나열한다(사본과 재빌드 결과 크기 동일). 각 항목: 이름 버전 - 라이선스 - 전문 파일(licenses/).
+
+[pdfme / PDF 생성]
+- @pdfme/common 6.2.8 - MIT (Copyright (c) 2020 HandDot) - licenses/pdfme-LICENSE.md
+- @pdfme/generator 6.2.8 - MIT (HandDot) - licenses/pdfme-LICENSE.md
+- @pdfme/schemas 6.2.8 - MIT (HandDot) - licenses/pdfme-LICENSE.md
+- @pdfme/pdf-lib 6.2.8 (pdf-lib 포크) - MIT (Copyright (c) 2019 Andrew Dillon) - licenses/@pdfme_pdf-lib-LICENSE.md
+- @pdf-lib/standard-fonts 1.0.0 - MIT (Andrew Dillon) - licenses/@pdf-lib_standard-fonts-LICENSE.md
+- @pdf-lib/upng 1.0.1 - MIT (Photopea) - licenses/@pdf-lib_upng-LICENSE
+- fontkit 2.0.4 - MIT (Devon Govett) - 패키지에 LICENSE 파일 없음, 아래 "표준 MIT 문구" 참조
+- restructure 3.0.2 - MIT (Devon Govett) - licenses/restructure-LICENSE
+- dfa 1.2.0 - MIT (Devon Govett) - 패키지에 LICENSE 파일 없음, 아래 참조
+- brotli 1.3.3 - MIT (Devon Govett) - 패키지에 LICENSE 파일 없음, 아래 참조
+- tiny-inflate 1.0.3 - MIT (Devon Govett) - licenses/tiny-inflate-LICENSE
+- unicode-properties 1.4.1 - MIT - licenses/unicode-properties-LICENSE
+- unicode-trie 2.0.0 - MIT - licenses/unicode-trie-LICENSE
+- clone 2.1.2 - MIT (Paul Vorbach) - licenses/clone-LICENSE
+- pako 3.0.3 - MIT AND Zlib (Vitaly Puzrin, Andrei Tuputcyn) - licenses/pako-LICENSE
+- jpeg-js 0.4.4 - BSD-3-Clause (Eugene Ware 외) - licenses/jpeg-js-LICENSE
+- ieee754 1.2.1 - BSD-3-Clause (Fair Oaks Labs, Feross Aboukhadijeh) - licenses/ieee754-LICENSE
+- base64-js 1.5.1 - MIT (Jameson Little) - licenses/base64-js-LICENSE
+- buffer 6.0.3 - MIT (Feross Aboukhadijeh) - licenses/buffer-LICENSE
+
+[바코드·서명·날짜·아이콘·UI]
+- bwip-js 4.11.4 - MIT (Mark Warren) - licenses/bwip-js-LICENSE
+- signature_pad 5.1.8 - MIT (Szymon Nowak) - licenses/signature_pad-LICENSE
+- air-datepicker 3.6.0 - MIT (t1m0n) - 패키지에 LICENSE 파일 없음, 아래 참조
+- date-fns 4.4.0 - MIT (Sasha Koss, Lesha Koss) - licenses/date-fns-LICENSE.md
+- lucide 1.88.0 - ISC (Lucide Icons and Contributors; 일부 Feather 유래 MIT 고지 포함) - licenses/lucide-LICENSE
+- dompurify 3.5.1 - (MPL-2.0 OR Apache-2.0) - licenses/dompurify-LICENSE (Apache-2.0), licenses/dompurify-LICENSE-MPL (MPL-2.0)
+- html-entities 2.6.0 - MIT (Dulin Marat) - licenses/html-entities-LICENSE
+- node-html-better-parser 1.5.9 - MIT (Tao Qiufeng) - licenses/node-html-better-parser-LICENSE
+- acorn 8.19.0 - MIT - licenses/acorn-LICENSE
+
+[색상·검증·컴파일러 헬퍼]
+- color 5.0.3 - MIT (Heather Arthur) - licenses/color-LICENSE
+- color-convert 3.1.3 - MIT (Heather Arthur) - licenses/color-convert-LICENSE
+- color-name 2.1.1 - MIT (Dmitry Ivanov) - licenses/color-name-LICENSE
+- color-string 2.1.4 - MIT (Heather Arthur) - licenses/color-string-LICENSE
+- zod 4.6.7 - MIT (Colin McDonnell) - licenses/zod-LICENSE
+- fast-deep-equal 3.1.3 - MIT (Evgeny Poberezkin) - licenses/fast-deep-equal-LICENSE
+- @swc/helpers 0.5.24 - Apache-2.0 - licenses/@swc_helpers-LICENSE
+
+[글꼴]
+- Nanum Gothic Regular (base64 로 번들에 내장): (c) 2010 NHN Corporation, SIL Open Font License 1.1 - licenses/OFL.txt
+
+비고: bwip-js 패키지의 부속 LICENSE.* (canvastoblob, filesaver, inconsolata)는 데모/보조 자산용이며 번들에는 해당 코드가 들어가지 않아 첨부하지 않았다. 나머지 MIT 저작권자 표기는 위 licenses/ 원문에 있다.
+
+표준 MIT 문구 (LICENSE 파일이 없는 fontkit, dfa, brotli 의 저작권자 Devon Govett, air-datepicker 의 저작권자 t1m0n 에 적용; 각 패키지 package.json 의 license 필드 "MIT" 기준):
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
