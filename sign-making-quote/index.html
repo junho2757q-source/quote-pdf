@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>간판 제작 견적서 PDF 만들기 - 제작·시공 품목 정리</title>
+<meta name="description" content="간판 제작 견적서의 디자인·제작·설치 항목을 CSV로 정리하세요. 가상 예시와 함께 문서번호별 PDF 생성 방법을 안내합니다.">
+<link rel="canonical" href="https://junho2757q-source.github.io/quote-pdf/sign-making-quote/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://junho2757q-source.github.io/quote-pdf/sign-making-quote/">
+<meta property="og:title" content="간판 제작 견적서 PDF 만들기">
+<meta property="og:description" content="간판 제작 견적서의 디자인·제작·설치 항목을 CSV로 정리하세요. 가상 예시와 함께 문서번호별 PDF 생성 방법을 안내합니다.">
+<style>
+
+body{font:15px/1.6 "Malgun Gothic",sans-serif;color:#111;background:#fff;max-width:820px;margin:0 auto;padding:16px 20px 48px}
+h1{font-size:22px;border-bottom:2px solid #111;padding-bottom:6px;margin:12px 0}
+h2{font-size:16px;margin:28px 0 8px;border-bottom:1px solid #999;padding-bottom:3px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #888;padding:5px 8px;text-align:left;vertical-align:top}
+th{background:#eee;font-weight:bold;width:28%}
+textarea{width:100%;height:13em;font:13px/1.4 Consolas,monospace;border:1px solid #666;box-sizing:border-box}
+input[type=text],select{border:1px solid #666;padding:3px;font:inherit}
+button{border:1px solid #111;background:#eee;padding:5px 16px;font:inherit;cursor:pointer}
+.err{color:#b00}
+.note{color:#444;font-size:13px}
+footer{margin-top:32px;border-top:1px solid #999;padding-top:8px;font-size:13px;color:#444}
+nav li{margin:2px 0}
+</style></head>
+<body>
+<h1>간판 제작 견적서 PDF 만들기</h1>
+<p>간판 제작 견적서는 디자인, 본체 제작, 출력물, 설치 작업을 구분하면 발주 범위를 설명하기 쉽습니다. 품명에는 소재와 크기, 수량 단위가 드러나도록 적으세요. 예를 들어 판넬 제작과 시트 출력은 별도 행으로 나누고, 설치비는 합의한 작업 범위에 맞춰 넣습니다. 같은 간판이라도 조명 유무와 마감 방식에 따라 품목 구성이 달라질 수 있습니다.</p>
+<p>기존 간판 철거, 전기 연결, 고소 작업이 필요한 경우에는 포함 여부를 먼저 확인하세요. 현장을 보지 않고 정하기 어려운 항목은 확정된 작업과 혼동되지 않도록 협의한 뒤 입력합니다. 아래 예시는 판넬 제작과 설치를 묶은 가상 견적이며, 표시된 단가로 실제 제작비를 판단하면 안 됩니다.</p>
+<p>사용할 때는 엑셀이나 스프레드시트에서 항목을 정리한 뒤 CSV로 저장합니다. CSV 첫 줄 헤더는 문서번호,거래처,일자,품명,수량,단가 순서로 정확히 입력하세요. 품명에는 작업이나 자재 이름을 적고, 수량과 단가에는 계산할 숫자를 넣습니다. 금액에 쉼표를 넣으면 열이 나뉠 수 있으므로 예시처럼 숫자만 적는 편이 편리합니다.</p>
+<p>같은 문서번호를 가진 행은 한 문서로 묶입니다. 한 거래의 품목이 여러 개라면 문서번호를 같게 적고 품명만 행마다 나누세요. 같은 문서번호에 거래처나 일자가 다르면 오류가 나므로, 묶을 행의 두 값을 먼저 맞춰 주세요. 다른 견적은 별도 문서번호를 쓰면 구분할 수 있습니다.</p>
+<p>이 도구는 부가세를 10%로 계산하고 원 단위 절사를 적용합니다. 견적 금액을 합의할 때는 부가세 포함 여부를 따로 확인하고, 생성된 PDF의 품목·수량·단가·합계를 검토하세요. 이 계산 방식이 모든 거래의 세무 처리에 맞는다는 뜻은 아닙니다. 거래에 필요한 증빙 종류도 별도로 확인해야 합니다.</p>
+<p>CSV와 PDF 생성은 브라우저 안에서만 처리됩니다. 실제 자료를 넣기 전 아래 가상 거래처 예시로 열 순서와 문서 묶음을 시험해 보세요. 예시 단가는 사용법 설명용이며 실제 시세나 권장 판매 가격이 아닙니다. 작업 범위와 비용이 확정되면 값을 바꾸고, 내려받은 PDF를 다시 확인한 뒤 사용하세요.</p>
+
+<h2>CSV 예시</h2>
+<p class="note">아래는 가상 거래처와 품목입니다. 열은 첫 줄 헤더 이름(문서번호·거래처·일자·품명·수량·단가)으로 찾으므로 순서는 상관없습니다. 같은 문서번호에서 거래처나 일자가 다르면 오류가 납니다.</p>
+<table>
+<tr><th style="width:auto">문서번호</th><th style="width:auto">거래처</th><th style="width:auto">일자</th><th style="width:auto">품명</th><th style="width:auto">수량</th><th style="width:auto">단가</th></tr>
+<tr><td>SG-001</td><td>가상 모람상점</td><td>2026-12-05</td><td>판넬 간판 제작 1200x600mm</td><td>1</td><td>200000</td></tr>
+<tr><td>SG-001</td><td>가상 모람상점</td><td>2026-12-05</td><td>간판 설치 작업</td><td>1</td><td>100000</td></tr>
+<tr><td>SG-002</td><td>가상 여울공간</td><td>2026-12-05</td><td>시트 출력 1장</td><td>2</td><td>30000</td></tr>
+</table>
+
+<h2>생성기</h2>
+<table>
+<tr><th>종류</th><td><select id="kind"><option>견적서</option><option>청구서</option></select></td></tr>
+<tr><th>공급자 상호(선택)</th><td><input id="supplier" type="text"></td></tr>
+<tr><th>CSV 파일</th><td><input type="file" id="file" accept=".csv,text/csv"></td></tr>
+</table>
+<textarea id="csv" aria-label="CSV 입력">문서번호,거래처,일자,품명,수량,단가
+SG-001,가상 모람상점,2026-12-05,판넬 간판 제작 1200x600mm,1,200000
+SG-001,가상 모람상점,2026-12-05,간판 설치 작업,1,100000
+SG-002,가상 여울공간,2026-12-05,시트 출력 1장,2,30000
+</textarea>
+<p><button id="go">PDF 생성</button></p>
+<p id="msg" role="status"></p>
+<p class="note">주민등록번호·계좌번호·연락처 등 개인정보는 넣지 마세요. 브라우저가 여러 파일 다운로드 허용을 물을 수 있습니다.</p>
+
+<h2>다른 페이지</h2>
+<nav><ul>
+<li><a href="../">처음 페이지 (엑셀 견적서 PDF 무료 만들기)</a></li>
+<li><a href="../geore-myeongse/">거래명세표 PDF 만들기</a></li><li><a href="../cheonggu/">청구서 PDF 무료 양식</a></li><li><a href="../interior-quote/">인테리어 견적서 양식</a></li><li><a href="../excel-to-pdf-quote/">엑셀 견적서 PDF 변환</a></li><li><a href="../bulk-quote/">견적서 여러 장 한 번에 만들기</a></li><li><a href="../move-in-cleaning-quote/">입주청소 견적서 양식</a></li><li><a href="../moving-service-quote/">이사 견적서 양식</a></li><li><a href="../flower-wreath-quote/">꽃집·화환 견적서 양식</a></li><li><a href="../welding-metalwork-quote/">용접·철물 견적서 양식</a></li>
+</ul></nav>
+
+<footer>
+<p>오픈소스 사용: pdfme (MIT, Copyright (c) 2020 HandDot) - <a href="../licenses/pdfme-LICENSE.md">라이선스 전문</a>. 글꼴 Nanum Gothic (SIL Open Font License 1.1, (c) 2010 NHN Corporation) - <a href="../licenses/OFL.txt">전문</a>. 그 밖의 구성요소는 <a href="../THIRD-PARTY.txt">THIRD-PARTY.txt</a> 참고.</p>
+</footer>
+<script src="../dist/app.js"></script>
+</body></html>
