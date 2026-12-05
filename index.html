@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://junho2757q-source.github.io/quote-pdf/">
 <title>엑셀 견적서 PDF 무료 만들기 - 견적서·청구서 PDF 일괄 생성</title>
 <meta name="description" content="엑셀에서 저장한 CSV를 붙여 넣으면 문서번호별 견적서·청구서 PDF를 브라우저에서 바로 만듭니다. 설치와 가입이 필요 없고 입력한 내용은 서버로 전송되지 않습니다.">
 <meta property="og:type" content="website">
@@ -42,8 +43,8 @@ Q-002,라마바산업,2026-12-05,명함 인쇄,500,120
 
 <h2>입력 형식</h2>
 <table>
-<tr><th>열 순서</th><td>문서번호, 거래처, 일자(YYYY-MM-DD), 품명, 수량, 단가</td></tr>
-<tr><th>묶음 규칙</th><td>같은 문서번호의 행은 한 문서로 묶입니다.</td></tr>
+<tr><th>열 이름</th><td>첫 줄 헤더 이름으로 열을 찾으므로 순서는 상관없습니다. 헤더 이름은 문서번호, 거래처, 일자(YYYY-MM-DD), 품명, 수량, 단가입니다.</td></tr>
+<tr><th>묶음 규칙</th><td>같은 문서번호의 행은 한 문서로 묶입니다. 같은 문서번호에서 거래처나 일자가 다르면 오류가 납니다.</td></tr>
 <tr><th>값 범위</th><td>수량은 1 이상 정수, 단가는 0 이상 정수. 틀리면 행 번호와 함께 오류를 표시합니다.</td></tr>
 <tr><th>계산</th><td>공급가액 = 합(수량 x 단가), 부가세 = 공급가액의 10% 원 단위 절사, 합계 = 공급가액 + 부가세</td></tr>
 </table>
@@ -61,8 +62,15 @@ Q-002,라마바산업,2026-12-05,명함 인쇄,500,120
 <tr><th>다운로드</th><td>문서별 개별 다운로드이며 ZIP 묶음은 없습니다.</td></tr>
 </table>
 
-<h2>기업용 문의</h2>
-<p><!-- 기업용 문의 안내 자리: 내용 확정 후 기입 --></p>
+
+<h2>용도별 안내</h2>
+<ul>
+<li><a href="geore-myeongse/">거래명세표 PDF 만들기</a></li>
+<li><a href="cheonggu/">청구서 PDF 무료 양식</a></li>
+<li><a href="interior-quote/">인테리어 견적서 양식</a></li>
+<li><a href="excel-to-pdf-quote/">엑셀 견적서 PDF 변환</a></li>
+<li><a href="bulk-quote/">견적서 여러 장 한 번에 만들기</a></li>
+</ul>
 
 <footer>
 <p>오픈소스 사용: pdfme (MIT, Copyright (c) 2020 HandDot) - <a href="licenses/pdfme-LICENSE.md">라이선스 전문</a>. 글꼴 Nanum Gothic (SIL Open Font License 1.1, (c) 2010 NHN Corporation) - <a href="licenses/OFL.txt">전문</a>. 그 밖의 구성요소는 <a href="THIRD-PARTY.txt">THIRD-PARTY.txt</a> 참고.</p>
